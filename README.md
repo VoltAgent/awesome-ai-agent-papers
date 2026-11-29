@@ -64,6 +64,39 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 
 
 
+<br/>
+
+You ship products with AI, but every launch still dies quietly because nobody posts about it. [EveryFeed](https://everyfeed.ai/) plugs your AI assistant into a social workspace that drafts, schedules, and publishes across 35+ channels — no agency, no marketing hire.
+
+<a href="https://everyfeed.ai/">
+<img src="https://cdn.voltagent.dev/awesome-repo/everyfeed-social.png" alt="everyfeed"  /><br/>
+</a>
+
+<br/>
+
+
+
+<a href="https://launchkit.getdesign.md/">
+<img src="https://cdn.voltagent.dev/awesome-repo/website-starter-kit-banner-dark-0315e5f9c1.png" alt="launchkit"  /><br/>
+</a>
+
+<br/>
+
+
+<a href="https://mobile-starterkit.getdesign.md/">
+<img src="https://cdn.voltagent.dev/awesome-repo/mobile-starter-kit-banner-light-450ba0a9b0.png" alt="mobilekit"  /><br/>
+</a>
+
+<br/>
+
+<details open id="multi-agent">
+<summary><h3 style="display:inline">Multi-Agent (57)</h3></summary>
+
+<br>
+
+| Paper | arXiv ID |
+|---|:---:|
+| **[Can AI Agents Make Open-Ended Scientific Discovery? Evidence from Station](https://arxiv.org/pdf/2610.08927)** - Studies open-ended machine-learning research in Station, where agents choose research directions, run experiments, discuss ideas, and publish papers that other agents build on. | <a href="https://arxiv.org/abs/2610.08927"><img src="https://img.shields.io/badge/arXiv-2610.08927-b31b1b.svg" alt="arXiv" /></a> |
 | Paper | arXiv ID |
 |---|:---:|
 | **[NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning](https://arxiv.org/pdf/2605.16757)** - Wires role-free LLM agents into layers like a neural network, where agents pass text messages to the next layer and each agent's own LoRA adapter is trained jointly with REINFORCE using only the final answer's reward. Larger systems are grown step by step from smaller trained ones, which worked better than training them from scratch, and it beat inference-time and trained baselines on the reasoning, knowledge, and coding benchmarks tested with small frozen backbones (0.6B to 7B). | <a href="https://arxiv.org/abs/2605.16757"><img src="https://img.shields.io/badge/arXiv-2605.16757-b31b1b.svg" alt="arXiv" /></a> |
