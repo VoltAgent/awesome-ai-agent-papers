@@ -343,13 +343,14 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (102)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (102)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/pdf/2612.07814)** - Trains an agentic model for science with RL from GLM-5.3-Flash on physics research tasks written by physicists, rewarded only by programmatic tests. Trained on physics alone, it scores above GLM-5.3-Flash on all five benchmarks the authors ran, including coding on Terminal-Bench 4.0. | <a href="https://arxiv.org/abs/2612.07814"><img src="https://img.shields.io/badge/arXiv-2612.07814-b31b1b.svg" alt="arXiv" /></a> |
 | **[Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/pdf/2601.12762)** - Teaches a model to use tools by trying them first instead of copying expert tool-call traces: it is fine-tuned on traces that include tool trials and self-corrections, then trained with RL (GRPO) to coordinate trying and executing. It generalizes better than existing baselines to new or unfamiliar tools. | <a href="https://arxiv.org/abs/2601.12762"><img src="https://img.shields.io/badge/arXiv-2601.12762-b31b1b.svg" alt="arXiv" /></a> |
 | **[Spotter: Let the Embodied Model Lead, and the VLM Reflect for It](https://arxiv.org/pdf/2609.36808)** - Lets a robot policy keep acting on its own while a small local model screens each action chunk in parallel; only when an error is confirmed does a VLM step in, repair it with simple motion primitives, and hand control back. With GPT as the VLM, this raises success by 5.6 and 7.5 points for two policies on the RoboCasa benchmark and from 53% to 83% on a real robot. | <a href="https://arxiv.org/abs/2609.36808"><img src="https://img.shields.io/badge/arXiv-2609.36808-b31b1b.svg" alt="arXiv" /></a> |
 | **[TabAgent: Distilling LLM Agent Components into Cheap Classifiers](https://arxiv.org/pdf/2602.16429)** - Trains a small classifier on an agent's own successful runs to make its repeated fixed-choice decisions, like which tools to shortlist or which model to route to, instead of calling an LLM each time. On AppWorld tool shortlisting it recovers almost all the tools the GPT-5.4 shortlister picked, at about 1,000x lower latency and 100,000x lower cost per decision. | <a href="https://arxiv.org/abs/2602.16429"><img src="https://img.shields.io/badge/arXiv-2602.16429-b31b1b.svg" alt="arXiv" /></a> |
