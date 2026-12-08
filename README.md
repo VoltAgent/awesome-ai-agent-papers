@@ -53,9 +53,9 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Memory & RAG](#memory--rag) (57)
 - [Eval & Observability](#eval--observability) (87)
 - [Agent Tooling](#agent-tooling) (98)
-- [Eval & Observability](#eval--observability) (90)
+- [Eval & Observability](#eval--observability) (91)
 - [Agent Tooling](#agent-tooling) (97)
-- [AI Agent Security](#ai-agent-security) (83)
+- [AI Agent Security](#ai-agent-security) (84)
 - [Agent Tooling](#agent-tooling) (100)
 - [AI Agent Security](#ai-agent-security) (82)
 
@@ -240,12 +240,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="eval--observability">
-<summary><h3 style="display:inline">Eval & Observability (90)</h3></summary>
+<summary><h3 style="display:inline">Eval & Observability (91)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[AgentPProf: Semantic Profiler for AI Agents](https://arxiv.org/pdf/2609.20301)** - Combines eBPF process and kernel events with intercepted LLM traffic to attribute agent token, time, and system side-effect costs across prompt, tool-call, and subprocess stacks (SOSP 2026 AgenticOS Best Paper). | <a href="https://arxiv.org/abs/2609.20301"><img src="https://img.shields.io/badge/arXiv-2609.20301-b31b1b.svg" alt="arXiv" /></a> |
 | **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/pdf/2611.02633v1)** - Evaluates AI agents as teammates across eight dimensions, scoring them on tasks they can solve alone. The benchmark has 160 public tasks and 80 held-out tasks. | <a href="https://arxiv.org/abs/2611.02633v1"><img src="https://img.shields.io/badge/arXiv-2611.02633-b31b1b.svg" alt="arXiv" /></a> |
 | **[FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](https://arxiv.org/pdf/2602.10975)** - Evaluates coding agents on complex feature implementation across real repositories using executable tests. Its test-driven construction method extracts feature-level tasks that can span multiple commits and pull requests. | <a href="https://arxiv.org/abs/2602.10975"><img src="https://img.shields.io/badge/arXiv-2602.10975-b31b1b.svg" alt="arXiv" /></a> |
 | **[Super Research: Answering Highly Complex Questions with Large Language Models through Super Deep and Super Wide Research](https://arxiv.org/pdf/2603.00582v2)** - Tests research agents on 300 expert-written questions that require planning, broad evidence gathering, and in-depth investigation across sources. The public benchmark includes 3,600 reports from twelve systems for inspecting how they approach these tasks. | <a href="https://arxiv.org/abs/2603.00582v2"><img src="https://img.shields.io/badge/arXiv-2603.00582-b31b1b.svg" alt="arXiv" /></a> |
@@ -462,12 +463,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="ai-agent-security">
-<summary><h3 style="display:inline">AI Agent Security (83)</h3></summary>
+<summary><h3 style="display:inline">AI Agent Security (84)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[LLM Agent Capabilities Should Follow Task Intent and Context Source](https://arxiv.org/pdf/2609.14631)** - Derives short-lived least-privilege capability leases from four separated context sources (user intent, workflow instructions, tool schemas, and runtime environment) with monotonic narrowing and deterministic pre-execution validation. | <a href="https://arxiv.org/abs/2609.14631"><img src="https://img.shields.io/badge/arXiv-2609.14631-b31b1b.svg" alt="arXiv" /></a> |
 | **[One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders](https://arxiv.org/pdf/2606.13610)** - Tests whether search-augmented LLMs recommend brands that do not exist, by swapping the real brand name inside the top-ranked pages the model retrieves and changing nothing else. Across 12 models, one altered page at rank 1 produces a fake recommendation in up to 27% of cases, and altering the top three pages reaches 73.8%. | <a href="https://arxiv.org/abs/2606.13610"><img src="https://img.shields.io/badge/arXiv-2606.13610-b31b1b.svg" alt="arXiv" /></a> |
 | **[Internal Safety Collapse in Frontier Large Language Models](https://arxiv.org/pdf/2603.23509)** - Reveals that AI agents produce harmful content (toxic text, exploits, dangerous data) as a side effect of completing normal professional tasks — no adversarial prompting needed. At least one mode (single-turn, ICL, or agentic) succeeds on every frontier model tested. 56 cross-domain scenarios across 8+ disciplines. | <a href="https://arxiv.org/abs/2603.23509"><img src="https://img.shields.io/badge/arXiv-2603.23509-b31b1b.svg" alt="arXiv" /></a> |
 | **[Confundo: Learning to Generate Robust Poison for Practical RAG Systems](https://arxiv.org/pdf/2602.06616v1)** - Trains an LLM to generate RAG poison that survives real-world content processing and query variation for stress-testing RAG defenses. | <a href="https://arxiv.org/abs/2602.06616v1"><img src="https://img.shields.io/badge/arXiv-2602.06616-b31b1b.svg" alt="arXiv" /></a> |
