@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-365+-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-409-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -47,17 +47,11 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 
 ### Table of Contents
 
-- [Multi-Agent](#multi-agent) (53)
-- [Memory & RAG](#memory--rag) (59)
-- [Multi-Agent](#multi-agent) (54)
-- [Memory & RAG](#memory--rag) (57)
-- [Eval & Observability](#eval--observability) (87)
-- [Agent Tooling](#agent-tooling) (98)
-- [Eval & Observability](#eval--observability) (91)
-- [Agent Tooling](#agent-tooling) (97)
-- [AI Agent Security](#ai-agent-security) (83)
-- [Agent Tooling](#agent-tooling) (100)
-- [AI Agent Security](#ai-agent-security) (82)
+- [Multi-Agent](#multi-agent) (65)
+- [Memory & RAG](#memory--rag) (62)
+- [Eval & Observability](#eval--observability) (92)
+- [Agent Tooling](#agent-tooling) (106)
+- [AI Agent Security](#ai-agent-security) (84)
 
 <br>
 
@@ -90,7 +84,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br/>
 
 <details open id="multi-agent">
-<summary><h3 style="display:inline">Multi-Agent (57)</h3></summary>
+<summary><h3 style="display:inline">Multi-Agent (65)</h3></summary>
 
 <br>
 
@@ -169,7 +163,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details open id="memory--rag">
-<summary><h3 style="display:inline">Memory & RAG (59)</h3></summary>
+<summary><h3 style="display:inline">Memory & RAG (62)</h3></summary>
 
 <br>
 
@@ -243,7 +237,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="eval--observability">
-<summary><h3 style="display:inline">Eval & Observability (91)</h3></summary>
+<summary><h3 style="display:inline">Eval & Observability (92)</h3></summary>
 
 <br>
 
@@ -347,8 +341,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (106)</h3></summary>
 
 <br>
 
@@ -466,7 +459,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="ai-agent-security">
-<summary><h3 style="display:inline">AI Agent Security (83)</h3></summary>
+<summary><h3 style="display:inline">AI Agent Security (84)</h3></summary>
 
 <br>
 
