@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-416-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-417-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -50,7 +50,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (63)
 - [Eval & Observability](#eval--observability) (94)
-- [Agent Tooling](#agent-tooling) (108)
+- [Agent Tooling](#agent-tooling) (109)
 - [AI Agent Security](#ai-agent-security) (85)
 
 <br>
@@ -345,12 +345,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (108)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (109)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/pdf/2612.07814)** - Trains a science agent on physics research tasks with rewards from automated tests. It outscored its base model on the five benchmarks the authors tested, including Terminal-Bench 4.0. | <a href="https://arxiv.org/abs/2612.07814"><img src="https://img.shields.io/badge/arXiv-2612.07814-b31b1b.svg" alt="arXiv" /></a> |
 | **[MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/pdf/2605.27366)** - Gives an agent a skill library it manages itself: it writes new skills when a task needs one, keeps a memory of past experience for each skill, finds skills through a catalog, and refines them with test and execution feedback. Evaluated on SkillsBench, SkillLearnBench, and FDABench. | <a href="https://arxiv.org/abs/2605.27366"><img src="https://img.shields.io/badge/arXiv-2605.27366-b31b1b.svg" alt="arXiv" /></a> |
 | **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/pdf/2611.21605)** - Trains visual agents to zoom into very large images (21 to 120 megapixels) with CrossRPO, an RL method that rewards solving sets of image versions that differ only in a small evidence region, so the agent has to read the evidence instead of guessing from common sense. Also releases ViRA-Train and ViRA-Bench. | <a href="https://arxiv.org/abs/2611.21605"><img src="https://img.shields.io/badge/arXiv-2611.21605-b31b1b.svg" alt="arXiv" /></a> |
 | **[Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/pdf/2601.12762)** - Teaches a model to use tools by trying them first instead of copying expert tool-call traces: it is fine-tuned on traces that include tool trials and self-corrections, then trained with RL (GRPO) to coordinate trying and executing. It generalizes better than existing baselines to new or unfamiliar tools. | <a href="https://arxiv.org/abs/2601.12762"><img src="https://img.shields.io/badge/arXiv-2601.12762-b31b1b.svg" alt="arXiv" /></a> |
