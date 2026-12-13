@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-365+-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-411-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -47,17 +47,11 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 
 ### Table of Contents
 
-- [Multi-Agent](#multi-agent) (53)
-- [Memory & RAG](#memory--rag) (59)
-- [Multi-Agent](#multi-agent) (54)
-- [Memory & RAG](#memory--rag) (57)
-- [Eval & Observability](#eval--observability) (87)
-- [Agent Tooling](#agent-tooling) (98)
-- [Eval & Observability](#eval--observability) (90)
-- [Agent Tooling](#agent-tooling) (97)
-- [AI Agent Security](#ai-agent-security) (83)
-- [Agent Tooling](#agent-tooling) (100)
-- [AI Agent Security](#ai-agent-security) (82)
+- [Multi-Agent](#multi-agent) (65)
+- [Memory & RAG](#memory--rag) (63)
+- [Eval & Observability](#eval--observability) (93)
+- [Agent Tooling](#agent-tooling) (106)
+- [AI Agent Security](#ai-agent-security) (84)
 
 <br>
 
@@ -90,7 +84,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br/>
 
 <details open id="multi-agent">
-<summary><h3 style="display:inline">Multi-Agent (57)</h3></summary>
+<summary><h3 style="display:inline">Multi-Agent (65)</h3></summary>
 
 <br>
 
@@ -162,19 +156,22 @@ You ship products with AI, but every launch still dies quietly because nobody po
 | **[When Numbers Start Talking: Implicit Numerical Coordination Among LLM-Based Agents](https://arxiv.org/pdf/2601.03846v1)** - Investigates covert communication in LLM multi-agent systems through game-theoretic analysis of implicit coordination signals across different communication regimes. | <a href="https://arxiv.org/abs/2601.03846v1"><img src="https://img.shields.io/badge/arXiv-2601.03846-b31b1b.svg" alt="arXiv" /></a> |
 | **[Bayesian Orchestration of Multi-LLM Agents for Cost-Aware Sequential Decision-Making](https://arxiv.org/pdf/2601.01522v1)** - Proposes a Bayesian, cost-aware multi-LLM orchestration framework that treats LLMs as approximate likelihood models and aggregates across diverse models for sequential decision-making. | <a href="https://arxiv.org/abs/2601.01522v1"><img src="https://img.shields.io/badge/arXiv-2601.01522-b31b1b.svg" alt="arXiv" /></a> |
 | **[OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/pdf/2504.16918)** - Turns natural-language optimization problems into working solver code with a four-agent pipeline (Formulator, Planner, Coder, Critic) and UCB bandit scheduling over candidate formulations. Mixing Gemma 27B and Llama 70B beats any single model; gets 88% on NLP4LP vs. 72% prior best. | <a href="https://arxiv.org/abs/2504.16918"><img src="https://img.shields.io/badge/arXiv-2504.16918-b31b1b.svg" alt="arXiv" /></a> |
+| **[Raven: The Harness of Harnesses for Composable Agentic Intelligence](https://arxiv.org/pdf/2609.33439v1)** - Treats each model-plus-harness pair as a reusable unit and builds a host agent that splits a goal into subtasks, matches each subtask to a specialized agent, and runs them in dependency order. Describes how those harnesses are constructed and improved from experience, and when composing agents covers more tasks than any single agent on a fixed budget. |
 
 </details>
 
 <br>
 
 <details open id="memory--rag">
-<summary><h3 style="display:inline">Memory & RAG (58)</h3></summary>
+<summary><h3 style="display:inline">Memory & RAG (63)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408)** - The system saves timestamped captions and transcripts at several levels of detail. To answer a question, a model writes Python to find relevant moments and asks a vision model to inspect the clips it selects. | <a href="https://arxiv.org/abs/2611.41408"><img src="https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg" alt="arXiv" /></a> |
 | **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)** - Turns trajectories from many users and different agents into lessons, and tags each lesson with who it applies to (one user-agent pair, a user, an agent, or everyone) so useful lessons get shared while private user facts stay put. Comes with CrossLearnBench, which pairs coding and terminal tasks with user preferences and privacy probes. | <a href="https://arxiv.org/abs/2611.10439"><img src="https://img.shields.io/badge/arXiv-2611.10439-b31b1b.svg" alt="arXiv" /></a> |
+| **[Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory: A Paired Evaluation Against Retrieval-Augmented Generation](https://arxiv.org/pdf/2611.09807)** - Stores dated facts that fade when unused and strengthen when recalled. It scored 71.4% versus 64.6% for transcript retrieval on four LoCoMo categories using 34% fewer prompt tokens, but the lead was statistically inconclusive across all five. | <a href="https://arxiv.org/abs/2611.09807"><img src="https://img.shields.io/badge/arXiv-2611.09807-b31b1b.svg" alt="arXiv" /></a> |
 | **[SPARK: Adaptive Parametric Knowledge Participation for Faithful Retrieval-Augmented Generation](https://arxiv.org/pdf/2606.27786)** - Keeps the LLM frozen and trains a tiny policy (about 0.01% extra parameters) that turns each FFN sublayer's contribution up or down at every decoding step, so a RAG model leans on the retrieved text instead of conflicting knowledge stored in its weights. Across six datasets it gives more faithful answers than competitive baselines. | <a href="https://arxiv.org/abs/2606.27786"><img src="https://img.shields.io/badge/arXiv-2606.27786-b31b1b.svg" alt="arXiv" /></a> |
 | **[Corpus2Skill: Don't Retrieve, Navigate — Distilling Enterprise Knowledge into Navigable Agent Skills for QA and RAG](https://arxiv.org/pdf/2604.14572)** - Compiles a corpus offline into a hierarchical tree of Agent Skills that the LLM agent navigates at query time, replacing retrieval with skill-tree traversal. | <a href="https://arxiv.org/abs/2604.14572"><img src="https://img.shields.io/badge/arXiv-2604.14572-b31b1b.svg" alt="arXiv" /></a> |
 | **[Semantic Level of Detail for Knowledge Graphs: Discovering Abstraction Boundaries via Spectral Heat Diffusion](https://arxiv.org/pdf/2603.08965)** - Gives an agent a continuous zoom control over a knowledge graph, so it can move between broad and detailed views without hand-tuning a community-detection resolution parameter. Proves the abstraction levels stay consistent as it zooms and shows stable boundary detection on noisy graphs. | <a href="https://arxiv.org/abs/2603.08965"><img src="https://img.shields.io/badge/arXiv-2603.08965-b31b1b.svg" alt="arXiv" /></a> |
@@ -227,6 +224,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 | **[CIRAG: Construction-Integration Retrieval and Adaptive Generation for Multi-hop Question Answering](https://arxiv.org/pdf/2601.06799v1)** - Proposes a construction-integration approach for multi-hop RAG that preserves multiple evidence chains via iterative triple construction and adaptively expands context granularity from triples to full passages. | <a href="https://arxiv.org/abs/2601.06799v1"><img src="https://img.shields.io/badge/arXiv-2601.06799-b31b1b.svg" alt="arXiv" /></a> |
 | **[Amory: Building Coherent Narrative-Driven Agent Memory through Agentic Reasoning](https://arxiv.org/pdf/2601.06282v1)** - Proposes a working memory framework that constructs structured episodic narratives from conversational fragments, consolidates memories with momentum, and semanticizes peripheral facts into semantic memory during offline time. | <a href="https://arxiv.org/abs/2601.06282v1"><img src="https://img.shields.io/badge/arXiv-2601.06282-b31b1b.svg" alt="arXiv" /></a> |
 | **[L-RAG: Balancing Context and Retrieval with Entropy-Based Lazy Loading](https://arxiv.org/pdf/2601.06551v1)** - Proposes an adaptive RAG framework that uses entropy-based gating to bypass vector database retrieval when model uncertainty is low, triggering expensive chunk retrieval only when genuine uncertainty is detected. | <a href="https://arxiv.org/abs/2601.06551v1"><img src="https://img.shields.io/badge/arXiv-2601.06551-b31b1b.svg" alt="arXiv" /></a> |
+| **[Over-Searching in Search-Augmented Large Language Models](https://arxiv.org/pdf/2601.05503v2)** - Evaluates when search-augmented LLMs make unnecessary tool calls across single-turn and multi-turn queries, showing that excess search hurts abstention on unanswerable questions and worsens with noisy retrieval. Introduces the Tokens Per Correctness metric, the OverSearchQA benchmark, and query- and retrieval-level mitigation strategies. | <a href="https://arxiv.org/abs/2601.05503v2"><img src="https://img.shields.io/badge/arXiv-2601.05503-b31b1b.svg" alt="arXiv" /></a> |
 | **[PRISMA: Reinforcement Learning Guided Two-Stage Policy Optimization in Multi-Agent Architecture for Open-Domain Multi-Hop QA](https://arxiv.org/pdf/2601.05465v1)** - Proposes a decoupled multi-agent RAG framework for multi-hop QA with a Plan-Retrieve-Inspect-Solve-Memoize architecture and two-stage GRPO optimization to address retrieval collapse over large corpora. | <a href="https://arxiv.org/abs/2601.05465v1"><img src="https://img.shields.io/badge/arXiv-2601.05465-b31b1b.svg" alt="arXiv" /></a> |
 | **[Controllable Memory Usage: Balancing Anchoring and Innovation in Long-Term Human-Agent Interaction](https://arxiv.org/pdf/2601.05107v1)** - Proposes a framework for user-controllable memory reliance in long-term agent interactions, modeling memory dependence as an explicit and steerable dimension. | <a href="https://arxiv.org/abs/2601.05107v1"><img src="https://img.shields.io/badge/arXiv-2601.05107-b31b1b.svg" alt="arXiv" /></a> |
 | **[Beyond Static Summarization: Proactive Memory Extraction for LLM Agents](https://arxiv.org/pdf/2601.04463v1)** - Proposes proactive memory extraction using self-questioning feedback loops instead of one-off static summarization to recover missing information and correct errors iteratively. | <a href="https://arxiv.org/abs/2601.04463v1"><img src="https://img.shields.io/badge/arXiv-2601.04463-b31b1b.svg" alt="arXiv" /></a> |
@@ -240,13 +238,14 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="eval--observability">
-<summary><h3 style="display:inline">Eval & Observability (90)</h3></summary>
+<summary><h3 style="display:inline">Eval & Observability (93)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
-| **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/pdf/2612.04093v1)** - Gives an LLM a domain model that keeps making the same mistakes and asks it to fix them by editing the weights directly, without hurting accuracy on other inputs. The benchmark has 65 faulty models across seven domains and three modalities. When the fault is described and the model can be run, LLMs succeed in 62% of trials. With only the weights, success drops to 4%. | <a href="https://arxiv.org/abs/2612.04093v1"><img src="https://img.shields.io/badge/arXiv-2612.04093-b31b1b.svg" alt="arXiv" /></a> |
+| **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/pdf/2612.04093v1)** - Tests whether LLM agents can fix recurring errors by editing the weights of 65 faulty models without hurting performance on other inputs. Success fell from 62% with a known fault and a runnable model to 4% with weights alone. | <a href="https://arxiv.org/abs/2612.04093v1"><img src="https://img.shields.io/badge/arXiv-2612.04093-b31b1b.svg" alt="arXiv" /></a> |
+| **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/pdf/2611.26613)** - Studies frontier agents such as GPT-6 Astra that control robots directly with low-level numerical actions across 12 manipulation benchmarks, where a critic labels each action's outcome and failure mode against the local intent the agent states with it. Agents recover 57.7% of failed actions by the end of the episode, and Grasp accounts for 54.4% of failed actions. | <a href="https://arxiv.org/abs/2611.26613"><img src="https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg" alt="arXiv" /></a> |
 | **[Measuring AI Agents as Teammates with Collaborative Intelligence](https://arxiv.org/pdf/2611.02633v1)** - Evaluates AI agents as teammates across eight dimensions, scoring them on tasks they can solve alone. The benchmark has 160 public tasks and 80 held-out tasks. | <a href="https://arxiv.org/abs/2611.02633v1"><img src="https://img.shields.io/badge/arXiv-2611.02633-b31b1b.svg" alt="arXiv" /></a> |
 | **[FeatureBench: Benchmarking Agentic Coding for Complex Feature Development](https://arxiv.org/pdf/2602.10975)** - Evaluates coding agents on complex feature implementation across real repositories using executable tests. Its test-driven construction method extracts feature-level tasks that can span multiple commits and pull requests. | <a href="https://arxiv.org/abs/2602.10975"><img src="https://img.shields.io/badge/arXiv-2602.10975-b31b1b.svg" alt="arXiv" /></a> |
 | **[Super Research: Answering Highly Complex Questions with Large Language Models through Super Deep and Super Wide Research](https://arxiv.org/pdf/2603.00582v2)** - Tests research agents on 300 expert-written questions that require planning, broad evidence gathering, and in-depth investigation across sources. The public benchmark includes 3,600 reports from twelve systems for inspecting how they approach these tasks. | <a href="https://arxiv.org/abs/2603.00582v2"><img src="https://img.shields.io/badge/arXiv-2603.00582-b31b1b.svg" alt="arXiv" /></a> |
@@ -344,8 +343,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
-<summary><h3 style="display:inline">Agent Tooling (101)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (106)</h3></summary>
 
 <br>
 
@@ -463,7 +461,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="ai-agent-security">
-<summary><h3 style="display:inline">AI Agent Security (83)</h3></summary>
+<summary><h3 style="display:inline">AI Agent Security (84)</h3></summary>
 
 <br>
 
