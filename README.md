@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-417-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-418-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -50,7 +50,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (63)
 - [Eval & Observability](#eval--observability) (94)
-- [Agent Tooling](#agent-tooling) (109)
+- [Agent Tooling](#agent-tooling) (110)
 - [AI Agent Security](#ai-agent-security) (85)
 
 <br>
@@ -345,12 +345,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (109)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (110)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/pdf/2610.06597)** - HEAR lets an agent harness tell the inference engine which requests depend on each other. The engine reports prefix cache matches and queue load so the harness can prioritize ready requests that reuse cached prompts. | <a href="https://arxiv.org/abs/2610.06597"><img src="https://img.shields.io/badge/arXiv-2610.06597-b31b1b.svg" alt="arXiv" /></a> |
 | **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/pdf/2612.07814)** - Trains a science agent on physics research tasks with rewards from automated tests. It outscored its base model on the five benchmarks the authors tested, including Terminal-Bench 4.0. | <a href="https://arxiv.org/abs/2612.07814"><img src="https://img.shields.io/badge/arXiv-2612.07814-b31b1b.svg" alt="arXiv" /></a> |
 | **[MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/pdf/2605.27366)** - Gives an agent a skill library it manages itself: it writes new skills when a task needs one, keeps a memory of past experience for each skill, finds skills through a catalog, and refines them with test and execution feedback. Evaluated on SkillsBench, SkillLearnBench, and FDABench. | <a href="https://arxiv.org/abs/2605.27366"><img src="https://img.shields.io/badge/arXiv-2605.27366-b31b1b.svg" alt="arXiv" /></a> |
 | **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/pdf/2611.21605)** - Trains visual agents to zoom into very large images (21 to 120 megapixels) with CrossRPO, an RL method that rewards solving sets of image versions that differ only in a small evidence region, so the agent has to read the evidence instead of guessing from common sense. Also releases ViRA-Train and ViRA-Bench. | <a href="https://arxiv.org/abs/2611.21605"><img src="https://img.shields.io/badge/arXiv-2611.21605-b31b1b.svg" alt="arXiv" /></a> |
