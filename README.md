@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-417-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-418-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -48,7 +48,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 ### Table of Contents
 
 - [Multi-Agent](#multi-agent) (66)
-- [Memory & RAG](#memory--rag) (63)
+- [Memory & RAG](#memory--rag) (64)
 - [Eval & Observability](#eval--observability) (94)
 - [Agent Tooling](#agent-tooling) (109)
 - [AI Agent Security](#ai-agent-security) (85)
@@ -164,12 +164,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details open id="memory--rag">
-<summary><h3 style="display:inline">Memory & RAG (63)</h3></summary>
+<summary><h3 style="display:inline">Memory & RAG (64)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/pdf/2612.26268)** - Keeps text records and the original photos, videos and e-mails, and only picks evidence once a question arrives: a search loop cites the items it relies on, adds photos taken minutes apart in the same city, trims the set to 40 items and lets a vision model read the originals. On the ATM-Bench personal-memory benchmark it beats the best baseline by 3.6–3.8 points while costing at least 5.6x less to run. | <a href="https://arxiv.org/abs/2612.26268"><img src="https://img.shields.io/badge/arXiv-2612.26268-b31b1b.svg" alt="arXiv" /></a> |
 | **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408)** - The system saves timestamped captions and transcripts at several levels of detail. To answer a question, a model writes Python to find relevant moments and asks a vision model to inspect the clips it selects. | <a href="https://arxiv.org/abs/2611.41408"><img src="https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg" alt="arXiv" /></a> |
 | **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)** - Turns trajectories from many users and different agents into lessons, and tags each lesson with who it applies to (one user-agent pair, a user, an agent, or everyone) so useful lessons get shared while private user facts stay put. Comes with CrossLearnBench, which pairs coding and terminal tasks with user preferences and privacy probes. | <a href="https://arxiv.org/abs/2611.10439"><img src="https://img.shields.io/badge/arXiv-2611.10439-b31b1b.svg" alt="arXiv" /></a> |
 | **[Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory: A Paired Evaluation Against Retrieval-Augmented Generation](https://arxiv.org/pdf/2611.09807)** - Stores dated facts that fade when unused and strengthen when recalled. It scored 71.4% versus 64.6% for transcript retrieval on four LoCoMo categories using 34% fewer prompt tokens, but the lead was statistically inconclusive across all five. | <a href="https://arxiv.org/abs/2611.09807"><img src="https://img.shields.io/badge/arXiv-2611.09807-b31b1b.svg" alt="arXiv" /></a> |
