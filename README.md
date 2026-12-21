@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500" height="500" alt="cover-image" src="https://github.com/user-attachments/assets/23718e60-9ad3-4105-999c-8372713c3fbb" />
+<img width="1500" height="500" alt="AI Agent Research Papers — 2027 Edition by VoltAgent" src="assets/cover.png" />
 </a>
 
 <br/>
