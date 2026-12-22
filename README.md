@@ -166,12 +166,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details open id="memory--rag">
-<summary><h3 style="display:inline">Memory & RAG (63)</h3></summary>
+<summary><h3 style="display:inline">Memory & RAG (64)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/pdf/2612.26268)** - Keeps text records and the original photos, videos and e-mails, and only picks evidence once a question arrives: a search loop cites the items it relies on, adds photos taken minutes apart in the same city, trims the set to 40 items and lets a vision model read the originals. On the ATM-Bench personal-memory benchmark it beats the best baseline by 3.6–3.8 points while costing at least 5.6x less to run. | <a href="https://arxiv.org/abs/2612.26268"><img src="https://img.shields.io/badge/arXiv-2612.26268-b31b1b.svg" alt="arXiv" /></a> |
 | **[Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems](https://arxiv.org/pdf/2612.15556)** - Reads the code of six agent-memory systems (Mem0, Graphiti, Letta, GraphRAG, Cognee, LangMem) as of August 2026 to see how each decides that a new memory matches a stored one: every threshold examined is a hardcoded constant, and none of the six publishes an error rate for that decision. On LongMemEval's 78 knowledge-update questions with a GPT-4o reader and grader, deleting the old fact gets 63 right and keeping both gets 61, but deletion wins on questions about the current value and loses on questions about the earlier one. | <a href="https://arxiv.org/abs/2612.15556"><img src="https://img.shields.io/badge/arXiv-2612.15556-b31b1b.svg" alt="arXiv" /></a> |
 | **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408)** - The system saves timestamped captions and transcripts at several levels of detail. To answer a question, a model writes Python to find relevant moments and asks a vision model to inspect the clips it selects. | <a href="https://arxiv.org/abs/2611.41408"><img src="https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg" alt="arXiv" /></a> |
 | **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)** - Turns trajectories from many users and different agents into lessons, and tags each lesson with who it applies to (one user-agent pair, a user, an agent, or everyone) so useful lessons get shared while private user facts stay put. Comes with CrossLearnBench, which pairs coding and terminal tasks with user preferences and privacy probes. | <a href="https://arxiv.org/abs/2611.10439"><img src="https://img.shields.io/badge/arXiv-2611.10439-b31b1b.svg" alt="arXiv" /></a> |
