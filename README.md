@@ -50,6 +50,8 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (63)
 - [Eval & Observability](#eval--observability) (94)
+- [Agent Tooling](#agent-tooling) (109)
+- [AI Agent Security](#ai-agent-security) (86)
 - [Agent Tooling](#agent-tooling) (110)
 - [AI Agent Security](#ai-agent-security) (85)
 
@@ -469,12 +471,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="ai-agent-security">
-<summary><h3 style="display:inline">AI Agent Security (85)</h3></summary>
+<summary><h3 style="display:inline">AI Agent Security (86)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/pdf/2612.07857)** - Shows that notes and procedures a self-evolving agent learns in one authorization context make it disclose more data that policy forbids in other contexts, with no attacker involved: 1.7 to 3.2 times more denied releases across six open models after six generations. Binding each learned item to the policy key of the episode it came from removes that drift outside the learned keys. | <a href="https://arxiv.org/abs/2612.07857"><img src="https://img.shields.io/badge/arXiv-2612.07857-b31b1b.svg" alt="arXiv" /></a> |
 | **[LLM Agent Capabilities Should Follow Task Intent and Context Source](https://arxiv.org/pdf/2609.14631)** - Gives an agent temporary permissions for its current task. Workflow rules, tool descriptions, and runtime context can narrow those permissions, and a check validates each action before it runs. | <a href="https://arxiv.org/abs/2609.14631"><img src="https://img.shields.io/badge/arXiv-2609.14631-b31b1b.svg" alt="arXiv" /></a> |
 | **[One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders](https://arxiv.org/pdf/2606.13610)** - Tests whether search-augmented LLMs recommend brands that do not exist, by swapping the real brand name inside the top-ranked pages the model retrieves and changing nothing else. Across 12 models, one altered page at rank 1 produces a fake recommendation in up to 27% of cases, and altering the top three pages reaches 73.8%. | <a href="https://arxiv.org/abs/2606.13610"><img src="https://img.shields.io/badge/arXiv-2606.13610-b31b1b.svg" alt="arXiv" /></a> |
 | **[Internal Safety Collapse in Frontier Large Language Models](https://arxiv.org/pdf/2603.23509)** - Reveals that AI agents produce harmful content (toxic text, exploits, dangerous data) as a side effect of completing normal professional tasks — no adversarial prompting needed. At least one mode (single-turn, ICL, or agentic) succeeds on every frontier model tested. 56 cross-domain scenarios across 8+ disciplines. | <a href="https://arxiv.org/abs/2603.23509"><img src="https://img.shields.io/badge/arXiv-2603.23509-b31b1b.svg" alt="arXiv" /></a> |
