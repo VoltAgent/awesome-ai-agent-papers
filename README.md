@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/VoltAgent/voltagent">
-<img width="1500" height="500" alt="cover-image" src="https://github.com/user-attachments/assets/23718e60-9ad3-4105-999c-8372713c3fbb" />
+<img width="1500" height="500" alt="AI Agent Research Papers — 2027 Edition by VoltAgent" src="assets/cover.png" />
 </a>
 
 <br/>
@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-417-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-418-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -52,6 +52,8 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Eval & Observability](#eval--observability) (94)
 - [Agent Tooling](#agent-tooling) (109)
 - [AI Agent Security](#ai-agent-security) (86)
+- [Agent Tooling](#agent-tooling) (110)
+- [AI Agent Security](#ai-agent-security) (85)
 
 <br>
 
@@ -170,6 +172,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems](https://arxiv.org/pdf/2612.15556)** - Reads the code of six agent-memory systems (Mem0, Graphiti, Letta, GraphRAG, Cognee, LangMem) as of August 2026 to see how each decides that a new memory matches a stored one: every threshold examined is a hardcoded constant, and none of the six publishes an error rate for that decision. On LongMemEval's 78 knowledge-update questions with a GPT-4o reader and grader, deleting the old fact gets 63 right and keeping both gets 61, but deletion wins on questions about the current value and loses on questions about the earlier one. | <a href="https://arxiv.org/abs/2612.15556"><img src="https://img.shields.io/badge/arXiv-2612.15556-b31b1b.svg" alt="arXiv" /></a> |
 | **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408)** - The system saves timestamped captions and transcripts at several levels of detail. To answer a question, a model writes Python to find relevant moments and asks a vision model to inspect the clips it selects. | <a href="https://arxiv.org/abs/2611.41408"><img src="https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg" alt="arXiv" /></a> |
 | **[Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction](https://arxiv.org/pdf/2611.10439)** - Turns trajectories from many users and different agents into lessons, and tags each lesson with who it applies to (one user-agent pair, a user, an agent, or everyone) so useful lessons get shared while private user facts stay put. Comes with CrossLearnBench, which pairs coding and terminal tasks with user preferences and privacy probes. | <a href="https://arxiv.org/abs/2611.10439"><img src="https://img.shields.io/badge/arXiv-2611.10439-b31b1b.svg" alt="arXiv" /></a> |
 | **[Compaction, Decay and Reinforcement in a Two-Tier Conversational Memory: A Paired Evaluation Against Retrieval-Augmented Generation](https://arxiv.org/pdf/2611.09807)** - Stores dated facts that fade when unused and strengthen when recalled. It scored 71.4% versus 64.6% for transcript retrieval on four LoCoMo categories using 34% fewer prompt tokens, but the lead was statistically inconclusive across all five. | <a href="https://arxiv.org/abs/2611.09807"><img src="https://img.shields.io/badge/arXiv-2611.09807-b31b1b.svg" alt="arXiv" /></a> |
@@ -245,6 +248,7 @@ You ship products with AI, but every launch still dies quietly because nobody po
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/pdf/2611.03634)** - Tests and trains web agents on 3,518 tasks in 153 local website replicas, including tasks that require signing in. | <a href="https://arxiv.org/abs/2611.03634"><img src="https://img.shields.io/badge/arXiv-2611.03634-b31b1b.svg" alt="arXiv" /></a> |
 | **[AgentPProf: Semantic Profiler for Long Horizon AI Agents](https://arxiv.org/pdf/2609.20301)** - Tracks where long-running agents spend tokens and time, and which tasks or tool calls cause system side effects. It connects model requests with process activity so those costs can be traced back to the work that caused them. | <a href="https://arxiv.org/abs/2609.20301"><img src="https://img.shields.io/badge/arXiv-2609.20301-b31b1b.svg" alt="arXiv" /></a> |
 | **[Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/pdf/2612.04093v1)** - Tests whether LLM agents can fix recurring errors by editing the weights of 65 faulty models without hurting performance on other inputs. Success fell from 62% with a known fault and a runnable model to 4% with weights alone. | <a href="https://arxiv.org/abs/2612.04093v1"><img src="https://img.shields.io/badge/arXiv-2612.04093-b31b1b.svg" alt="arXiv" /></a> |
 | **[AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control](https://arxiv.org/pdf/2611.26613)** - Studies frontier agents such as GPT-6 Astra that control robots directly with low-level numerical actions across 12 manipulation benchmarks, where a critic labels each action's outcome and failure mode against the local intent the agent states with it. Agents recover 57.7% of failed actions by the end of the episode, and Grasp accounts for 54.4% of failed actions. | <a href="https://arxiv.org/abs/2611.26613"><img src="https://img.shields.io/badge/arXiv-2611.26613-b31b1b.svg" alt="arXiv" /></a> |
@@ -345,12 +349,13 @@ You ship products with AI, but every launch still dies quietly because nobody po
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (109)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (110)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Can Agent Harnesses and Inference Engines Hear Each Other? The HEAR Protocol for Agentic LLM Serving](https://arxiv.org/pdf/2610.06597)** - HEAR lets an agent harness tell the inference engine which requests depend on each other. The engine reports prefix cache matches and queue load so the harness can prioritize ready requests that reuse cached prompts. | <a href="https://arxiv.org/abs/2610.06597"><img src="https://img.shields.io/badge/arXiv-2610.06597-b31b1b.svg" alt="arXiv" /></a> |
 | **[Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks](https://arxiv.org/pdf/2612.07814)** - Trains a science agent on physics research tasks with rewards from automated tests. It outscored its base model on the five benchmarks the authors tested, including Terminal-Bench 4.0. | <a href="https://arxiv.org/abs/2612.07814"><img src="https://img.shields.io/badge/arXiv-2612.07814-b31b1b.svg" alt="arXiv" /></a> |
 | **[MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/pdf/2605.27366)** - Gives an agent a skill library it manages itself: it writes new skills when a task needs one, keeps a memory of past experience for each skill, finds skills through a catalog, and refines them with test and execution feedback. Evaluated on SkillsBench, SkillLearnBench, and FDABench. | <a href="https://arxiv.org/abs/2605.27366"><img src="https://img.shields.io/badge/arXiv-2605.27366-b31b1b.svg" alt="arXiv" /></a> |
 | **[ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/pdf/2611.21605)** - Trains visual agents to zoom into very large images (21 to 120 megapixels) with CrossRPO, an RL method that rewards solving sets of image versions that differ only in a small evidence region, so the agent has to read the evidence instead of guessing from common sense. Also releases ViRA-Train and ViRA-Bench. | <a href="https://arxiv.org/abs/2611.21605"><img src="https://img.shields.io/badge/arXiv-2611.21605-b31b1b.svg" alt="arXiv" /></a> |
