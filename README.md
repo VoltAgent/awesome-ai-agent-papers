@@ -140,12 +140,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details open id="memory--rag">
-<summary><h3 style="display:inline">Memory & RAG (64)</h3></summary>
+<summary><h3 style="display:inline">Memory & RAG (65)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[Governed Persistent Memory: Source-Bound State Semantics and Fail-Closed Release for Long-Horizon Agents](https://arxiv.org/pdf/2608.12476v2)** - Checks the current state of a stored fact before an agent may use it in a claim, so records that were replaced, retracted or deleted cannot support an answer even when retrieval still finds them. On 3,600 fixed test cases about memory state it matches every expected outcome, while the best of three deliberately simple policies matches 1,800; the tests cover the rules and their implementation, not open-world model accuracy. | <a href="https://arxiv.org/abs/2608.12476"><img src="https://img.shields.io/badge/arXiv-2608.12476-b31b1b.svg" alt="arXiv" /></a> |
 | **[EviLoom: Query-Time Evidence Weaving from Multimodal Memory](https://arxiv.org/pdf/2612.26268)** - Keeps text records and the original photos, videos and e-mails, and only picks evidence once a question arrives: a search loop cites the items it relies on, adds photos taken minutes apart in the same city, trims the set to 40 items and lets a vision model read the originals. On the ATM-Bench personal-memory benchmark it beats the best baseline by 3.6–3.8 points while costing at least 5.6x less to run. | <a href="https://arxiv.org/abs/2612.26268"><img src="https://img.shields.io/badge/arXiv-2612.26268-b31b1b.svg" alt="arXiv" /></a> |
 | **[Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems](https://arxiv.org/pdf/2612.15556)** - Reads the code of six agent-memory systems (Mem0, Graphiti, Letta, GraphRAG, Cognee, LangMem) as of August 2026 to see how each decides that a new memory matches a stored one: every threshold examined is a hardcoded constant, and none of the six publishes an error rate for that decision. On LongMemEval's 78 knowledge-update questions with a GPT-4o reader and grader, deleting the old fact gets 63 right and keeping both gets 61, but deletion wins on questions about the current value and loses on questions about the earlier one. | <a href="https://arxiv.org/abs/2612.15556"><img src="https://img.shields.io/badge/arXiv-2612.15556-b31b1b.svg" alt="arXiv" /></a> |
 | **[Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/pdf/2611.41408)** - The system saves timestamped captions and transcripts at several levels of detail. To answer a question, a model writes Python to find relevant moments and asks a vision model to inspect the clips it selects. | <a href="https://arxiv.org/abs/2611.41408"><img src="https://img.shields.io/badge/arXiv-2611.41408-b31b1b.svg" alt="arXiv" /></a> |
