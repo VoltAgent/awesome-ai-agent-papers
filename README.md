@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-418-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-422-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -51,7 +51,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Memory & RAG](#memory--rag) (63)
 - [Eval & Observability](#eval--observability) (95)
 - [Agent Tooling](#agent-tooling) (109)
-- [AI Agent Security](#ai-agent-security) (86)
+- [AI Agent Security](#ai-agent-security) (90)
 - [Agent Tooling](#agent-tooling) (110)
 - [AI Agent Security](#ai-agent-security) (85)
 
@@ -449,12 +449,16 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="ai-agent-security">
-<summary><h3 style="display:inline">AI Agent Security (86)</h3></summary>
+<summary><h3 style="display:inline">AI Agent Security (90)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents](https://arxiv.org/pdf/2612.14029)** - Tests whether agents that use scientific tools can be pushed into chemical, biological, radiological, or nuclear misuse, with 113 real open-source tools served over MCP. An adaptive red-teaming agent succeeds in 16.2% to 60.1% of attacks across four frontier models. | <a href="https://arxiv.org/abs/2612.14029"><img src="https://img.shields.io/badge/arXiv-2612.14029-b31b1b.svg" alt="arXiv" /></a> |
+| **[Where You Inject Matters: The Trust Region Effect in LLM Agents](https://arxiv.org/pdf/2610.38867)** - Keeps a prompt injection's text the same and changes only where it appears in the agent's environment. An agent running GPT-5.4 follows an unsafe instruction in a README or TODO file 2.6 times more often on average than the same instruction in a code or data file. | <a href="https://arxiv.org/abs/2610.38867"><img src="https://img.shields.io/badge/arXiv-2610.38867-b31b1b.svg" alt="arXiv" /></a> |
+| **[AgentCIScope: Grounded Contextual Integrity Evaluation for LLM Agents](https://arxiv.org/pdf/2610.19158)** - Turns privacy cases into 936 multi-step tasks where an agent works across email, documents, and other apps, then checks whether it shares information it should not. Across 12 agents, 32.5% to 94.4% of single runs leak data. | <a href="https://arxiv.org/abs/2610.19158"><img src="https://img.shields.io/badge/arXiv-2610.19158-b31b1b.svg" alt="arXiv" /></a> |
+| **[DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](https://arxiv.org/pdf/2605.04808)** - Provides more than 50 simulated environments across 14 domains, copying systems such as Google Workspace, PayPal, and Slack, for testing attacks on AI agents. A red-teaming agent searches for working attacks through prompts, tools, skills, and the environment, and each benchmark case has a judge that checks the outcome. | <a href="https://arxiv.org/abs/2605.04808"><img src="https://img.shields.io/badge/arXiv-2605.04808-b31b1b.svg" alt="arXiv" /></a> |
 | **[Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](https://arxiv.org/pdf/2612.07857)** - Shows that notes and procedures a self-evolving agent learns in one authorization context make it disclose more data that policy forbids in other contexts, with no attacker involved: 1.7 to 3.2 times more denied releases across six open models after six generations. Binding each learned item to the policy key of the episode it came from removes that drift outside the learned keys. | <a href="https://arxiv.org/abs/2612.07857"><img src="https://img.shields.io/badge/arXiv-2612.07857-b31b1b.svg" alt="arXiv" /></a> |
 | **[LLM Agent Capabilities Should Follow Task Intent and Context Source](https://arxiv.org/pdf/2609.14631)** - Gives an agent temporary permissions for its current task. Workflow rules, tool descriptions, and runtime context can narrow those permissions, and a check validates each action before it runs. | <a href="https://arxiv.org/abs/2609.14631"><img src="https://img.shields.io/badge/arXiv-2609.14631-b31b1b.svg" alt="arXiv" /></a> |
 | **[One Polluted Page Is Enough: Evaluating Web Content Pollution in LLM Recommenders](https://arxiv.org/pdf/2606.13610)** - Tests whether search-augmented LLMs recommend brands that do not exist, by swapping the real brand name inside the top-ranked pages the model retrieves and changing nothing else. Across 12 models, one altered page at rank 1 produces a fake recommendation in up to 27% of cases, and altering the top three pages reaches 73.8%. | <a href="https://arxiv.org/abs/2606.13610"><img src="https://img.shields.io/badge/arXiv-2606.13610-b31b1b.svg" alt="arXiv" /></a> |
