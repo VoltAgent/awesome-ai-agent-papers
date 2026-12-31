@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-418-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-426-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -49,7 +49,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (63)
-- [Eval & Observability](#eval--observability) (95)
+- [Eval & Observability](#eval--observability) (97)
 - [Agent Tooling](#agent-tooling) (109)
 - [AI Agent Security](#ai-agent-security) (86)
 - [Agent Tooling](#agent-tooling) (110)
@@ -217,12 +217,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="eval--observability">
-<summary><h3 style="display:inline">Eval & Observability (95)</h3></summary>
+<summary><h3 style="display:inline">Eval & Observability (97)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[BlenderArena: A Professional-Pipeline Benchmark for 3D Agents](https://arxiv.org/pdf/2612.19785)** - Tests whether agents can complete 202 technical art tasks in Blender. The grader checks the files they produce across 20 production tracks. | <a href="https://arxiv.org/abs/2612.19785"><img src="https://img.shields.io/badge/arXiv-2612.19785-b31b1b.svg" alt="arXiv" /></a> |
 | **[Evaluating AI Agents on Open-Ended Computer Architecture Design](https://arxiv.org/pdf/2612.21142)** - ArchEval v1 tests whether AI agents can improve on published computer architecture designs. It also compares them with stronger, unpublished designs by human experts. | <a href="https://arxiv.org/abs/2612.21142"><img src="https://img.shields.io/badge/arXiv-2612.21142-b31b1b.svg" alt="arXiv" /></a> |
 | **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](https://arxiv.org/pdf/2611.03634)** - Tests and trains web agents on 3,518 tasks in 153 local website replicas, including tasks that require signing in. | <a href="https://arxiv.org/abs/2611.03634"><img src="https://img.shields.io/badge/arXiv-2611.03634-b31b1b.svg" alt="arXiv" /></a> |
 | **[AgentPProf: Semantic Profiler for Long Horizon AI Agents](https://arxiv.org/pdf/2609.20301)** - Tracks where long-running agents spend tokens and time, and which tasks or tool calls cause system side effects. It connects model requests with process activity so those costs can be traced back to the work that caused them. | <a href="https://arxiv.org/abs/2609.20301"><img src="https://img.shields.io/badge/arXiv-2609.20301-b31b1b.svg" alt="arXiv" /></a> |
