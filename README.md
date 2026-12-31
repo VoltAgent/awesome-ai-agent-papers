@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-438-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-439-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -49,7 +49,7 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (67)
-- [Eval & Observability](#eval--observability) (100)
+- [Eval & Observability](#eval--observability) (101)
 - [Agent Tooling](#agent-tooling) (119)
 - [AI Agent Security](#ai-agent-security) (86)
 - [Agent Tooling](#agent-tooling) (119)
@@ -219,12 +219,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="eval--observability">
-<summary><h3 style="display:inline">Eval & Observability (100)</h3></summary>
+<summary><h3 style="display:inline">Eval & Observability (101)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents](https://arxiv.org/pdf/2612.43913v1)** - Audits 1,295 papers to check what “long-horizon” actually tells readers about task length. The paper finds that the label usually identifies longer tasks but not a consistent step threshold, and proposes reporting required steps separately from actual agent effort. | <a href="https://arxiv.org/abs/2612.43913"><img src="https://img.shields.io/badge/arXiv-2612.43913-b31b1b.svg" alt="arXiv" /></a> |
 | **[AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/pdf/2612.30293)** - Tests when a voice assistant needs to search again. It checks how much of the answer the caller actually hears before time runs out. | <a href="https://arxiv.org/abs/2612.30293"><img src="https://img.shields.io/badge/arXiv-2612.30293-b31b1b.svg" alt="arXiv" /></a> |
 | **[Do Agent Benchmarks Do What They Say? An Executable-Contract Audit of Tool-Using Agent Environments](https://arxiv.org/pdf/2609.37315)** - Checks whether simulated tools in four agent benchmarks do what their descriptions promise. The authors found seven defects, including a tool that reported a successful write without saving anything. | <a href="https://arxiv.org/abs/2609.37315"><img src="https://img.shields.io/badge/arXiv-2609.37315-b31b1b.svg" alt="arXiv" /></a> |
 | **[Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](https://arxiv.org/pdf/2612.36522)** - Compares ten ways to train one model using six specialist teachers. Methods with similar scores on single-turn tasks performed quite differently when agents had to search, shop, or act across multiple turns. | <a href="https://arxiv.org/abs/2612.36522"><img src="https://img.shields.io/badge/arXiv-2612.36522-b31b1b.svg" alt="arXiv" /></a> |
