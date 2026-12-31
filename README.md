@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-431-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-432-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -50,9 +50,9 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (66)
 - [Eval & Observability](#eval--observability) (98)
-- [Agent Tooling](#agent-tooling) (115)
+- [Agent Tooling](#agent-tooling) (116)
 - [AI Agent Security](#ai-agent-security) (86)
-- [Agent Tooling](#agent-tooling) (115)
+- [Agent Tooling](#agent-tooling) (116)
 - [AI Agent Security](#ai-agent-security) (85)
 
 <br>
@@ -328,12 +328,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (115)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (116)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/pdf/2610.30949)** - Describes how an open-weight model for command-line coding agents was trained. It uses 15 billion of its 320 billion parameters at each step. | <a href="https://arxiv.org/abs/2610.30949"><img src="https://img.shields.io/badge/arXiv-2610.30949-b31b1b.svg" alt="arXiv" /></a> |
 | **[SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies](https://arxiv.org/pdf/2612.24627)** - Tracks emerging research topics and updates literature surveys as new papers appear. Its tests include whether it can trace changes in work on self-evolving agents and GUI agents while preserving the source for each claim. | <a href="https://arxiv.org/abs/2612.24627"><img src="https://img.shields.io/badge/arXiv-2612.24627-b31b1b.svg" alt="arXiv" /></a> |
 | **[JevSpawn: Adaptive Agentic Inference through Compositional Action Spaces](https://arxiv.org/pdf/2610.00437)** - Turns a task description into a set of actions an agent can try in parallel. It reuses the start of each plan and uses feedback to choose which paths to pursue. | <a href="https://arxiv.org/abs/2610.00437"><img src="https://img.shields.io/badge/arXiv-2610.00437-b31b1b.svg" alt="arXiv" /></a> |
 | **[Learning CLI Agents with Structured Action Credit under Selective Observation](https://arxiv.org/pdf/2605.08013)** - Trains command-line agents by giving credit to individual parts of a command and limiting how much of the workspace they see. The authors evaluate the method on shell tasks. | <a href="https://arxiv.org/abs/2605.08013"><img src="https://img.shields.io/badge/arXiv-2605.08013-b31b1b.svg" alt="arXiv" /></a> |
