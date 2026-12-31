@@ -16,7 +16,7 @@
 </div>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-![Papers Count](https://img.shields.io/badge/Research%20Papers-436-b31b1b)
+![Papers Count](https://img.shields.io/badge/Research%20Papers-437-b31b1b)
 ![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-ai-agent-papers?label=Last%20update)
 [![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)
 
@@ -50,9 +50,9 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 - [Multi-Agent](#multi-agent) (66)
 - [Memory & RAG](#memory--rag) (67)
 - [Eval & Observability](#eval--observability) (100)
-- [Agent Tooling](#agent-tooling) (117)
+- [Agent Tooling](#agent-tooling) (118)
 - [AI Agent Security](#ai-agent-security) (86)
-- [Agent Tooling](#agent-tooling) (117)
+- [Agent Tooling](#agent-tooling) (118)
 - [AI Agent Security](#ai-agent-security) (85)
 
 <br>
@@ -331,12 +331,13 @@ Hundreds of papers are published on arXiv every week, and a growing number of th
 <br>
 
 <details id="agent-tooling">
-<summary><h3 style="display:inline">Agent Tooling (117)</h3></summary>
+<summary><h3 style="display:inline">Agent Tooling (118)</h3></summary>
 
 <br>
 
 | Paper | arXiv ID |
 |---|:---:|
+| **[DADL: A Declarative Description Language for Enterprise Tool Libraries in LLM Agent Systems](https://arxiv.org/pdf/2605.05247)** - Describes REST APIs in YAML so one runtime can expose them to agents through MCP. The authors tested the format on 1,833 tool definitions from 20 services. | <a href="https://arxiv.org/abs/2605.05247"><img src="https://img.shields.io/badge/arXiv-2605.05247-b31b1b.svg" alt="arXiv" /></a> |
 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](https://arxiv.org/pdf/2608.30530)** - Turns feedback on generated web pages into browser tests. The model keeps edits that fix the issue and still pass earlier tests. | <a href="https://arxiv.org/abs/2608.30530"><img src="https://img.shields.io/badge/arXiv-2608.30530-b31b1b.svg" alt="arXiv" /></a> |
 | **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://arxiv.org/pdf/2610.30949)** - Describes how an open-weight model for command-line coding agents was trained. It uses 15 billion of its 320 billion parameters at each step. | <a href="https://arxiv.org/abs/2610.30949"><img src="https://img.shields.io/badge/arXiv-2610.30949-b31b1b.svg" alt="arXiv" /></a> |
 | **[SCILINEAGE, a Structural Framework for Survey Timing Audit, White Space Prediction, and Living Domain Genealogies](https://arxiv.org/pdf/2612.24627)** - Tracks emerging research topics and updates literature surveys as new papers appear. Its tests include whether it can trace changes in work on self-evolving agents and GUI agents while preserving the source for each claim. | <a href="https://arxiv.org/abs/2612.24627"><img src="https://img.shields.io/badge/arXiv-2612.24627-b31b1b.svg" alt="arXiv" /></a> |
